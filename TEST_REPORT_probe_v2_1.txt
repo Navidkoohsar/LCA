@@ -1,0 +1,208 @@
+probe_iran_sources_v2_1.py - offline logic tests against a LOCAL MOCK server (synthetic universe of 123 instruments). They test the script logic only, not TSETMC.
+
+[budget/cache tests]
+################ A
+probe_iran_sources_v2.1  2026-12-03 02:30:27 (Tehran)  READ-ONLY  attempts=3  samples=['فولاد', 'وبملت', 'اهرم']
+PROBE enumerate: GetInstrumentSearch prefix enumeration (no list endpoint assumed)
+CONTROL (GetInstrumentSearch/فولاد): OK  profile=A
+COVERAGE: PARTIAL  <- BUDGET_EXHAUSTED: 39 prefixes were never queried | FAILED_PREFIXES: 4 prefixes failed after retries (network/BAD_JSON/BAD_SHAPE); re-run resumes them
+- instruments found: 0  (LOWER BOUND of what search can reach; this is NOT the number of instruments in the market)
+- truncation criterion: suspect <=> reply length == M (max over all replies so far); M now = 0; CAP_NOT_OBSERVED (no reply proven truncated; largest reply M=0)
+- suspects: 0  verdicts: {}
+- HTTP requests in this enumeration (retries INCLUDED): 10/10  = 4 logical queries + 6 retries   (queries cut short by the budget during a retry: 1); control requests so far (separate, not in the budget): 1
+- answered from cache (no HTTP): 0   never queried (budget): 39   failed: 4 {'ا': 'CONN_CLOSED', 'ب': 'CONN_CLOSED', 'پ': 'CONN_CLOSED', 'ت': 'CONN_CLOSED'}   cache: outA/enum_cache.json
+- per depth: {"1": {"prefixes": 43, "queried_ok": 0, "failed": 4, "not_queried_budget": 39, "from_cache_total_so_far": 0, "M_max_reply_len_now": 0, "replies_at_M": 0, "suspects": 0, "expanded": 0}}
+- audit of non-suspects: requested 0, checked 0, violations 0, row-missing 0
+- duplicate display names: 0 []   row fields: []
+- ASSUMPTIONS: results of a longer query are a subset of a shorter query's results; an instrument is reachable only through a prefix of at most depth_limit characters from the letters/digits set; an instrument whose name contains none of those characters at the explored positions is invisible
+
+HTTP requests in this run (every attempt, retries included): 11  of which retries: 6
+  by group: {'control': 1, 'enumerate': 10}   (control = the GetInstrumentSearch/فولاد check run before every group)
+  by outcome class: {'OK': 1, 'CONN_CLOSED': 10}
+written: outA/probe_report.txt, probe_results.json, evidence_index.json, raw_* files
+################ B
+probe_iran_sources_v2.1  2026-12-03 02:30:53 (Tehran)  READ-ONLY  attempts=3  samples=['فولاد', 'وبملت', 'اهرم']
+PROBE enumerate: GetInstrumentSearch prefix enumeration (no list endpoint assumed)
+CONTROL (GetInstrumentSearch/فولاد): OK  profile=A
+refusing to continue: outB/enum_cache.json was not written by v2.1 (meta=None). v2 and v2.1 caches are never mixed: use a fresh --out folder (default probe_out2_1).
+################ C (--out probe_out2 refused)
+refusing: probe_out2 is the v2 folder. v2.1 uses its own folder (default probe_out2_1).
+################ D (default folder probe_out2_1, 60-request run then resume)
+cwdD/r1.txt:COVERAGE: PARTIAL  <- BUDGET_EXHAUSTED: 286 prefixes were never queried | UNDECIDED: 6 suspects whose children were not all answered
+cwdD/r1.txt:- HTTP requests in this enumeration (retries INCLUDED): 60/60  = 58 logical queries + 2 retries   (queries cut short by the budget during a retry: 0); control requests so far (separate, not in the budget): 1
+cwdD/r1.txt:- answered from cache (no HTTP): 0   never queried (budget): 286   failed: 0 {}   cache: probe_out2_1/enum_cache.json
+cwdD/r1.txt:HTTP requests in this run (every attempt, retries included): 61  of which retries: 2
+cwdD/r2.txt:COVERAGE: COMPLETE_UNDER_ASSUMPTIONS
+cwdD/r2.txt:- HTTP requests in this enumeration (retries INCLUDED): 286/2000  = 286 logical queries + 0 retries   (queries cut short by the budget during a retry: 0); control requests so far (separate, not in the budget): 1
+cwdD/r2.txt:- answered from cache (no HTTP): 58   never queried (budget): 0   failed: 0 {}   cache: probe_out2_1/enum_cache.json
+cwdD/r2.txt:HTTP requests in this run (every attempt, retries included): 287  of which retries: 0
+
+################ t1
+probe_iran_sources_v2.1  2026-12-03 02:31:12 (Tehran)  READ-ONLY  attempts=3  samples=['فولاد', 'وبملت', 'اهرم']
+PROBE enumerate: GetInstrumentSearch prefix enumeration (no list endpoint assumed)
+CONTROL (GetInstrumentSearch/فولاد): OK  profile=A
+COVERAGE: COMPLETE_UNDER_ASSUMPTIONS
+- instruments found: 123  (LOWER BOUND of what search can reach; this is NOT the number of instruments in the market)
+- truncation criterion: suspect <=> reply length == M (max over all replies so far); M now = 25; CAP_CONFIRMED_BY_CHILD_PROOF (cap=25)
+- suspects: 7  verdicts: {'PROVEN': 7}
+- HTTP requests in this enumeration (retries INCLUDED): 348/2000  = 346 logical queries + 2 retries   (queries cut short by the budget during a retry: 0); control requests so far (separate, not in the budget): 1
+- answered from cache (no HTTP): 0   never queried (budget): 0   failed: 0 {}   cache: out_t1/enum_cache.json
+- per depth: {"1": {"prefixes": 43, "queried_ok": 43, "failed": 0, "not_queried_budget": 0, "from_cache_total_so_far": 0, "M_max_reply_len_now": 25, "replies_at_M": 7, "suspects": 7, "expanded": 7}, "2": {"prefixes": 301, "queried_ok": 301, "failed": 0, "not_queried_budget": 0, "from_cache_total_so_far": 0, "M_max_reply_len_now": 25, "replies_at_M": 7, "suspects": 0, "expanded": 0}}
+- audit of non-suspects: requested 10, checked 2, violations 0, row-missing 0
+- duplicate display names: 0 []   row fields: ['insCode', 'lVal18AFC', 'lVal30']
+- ASSUMPTIONS: results of a longer query are a subset of a shorter query's results; an instrument is reachable only through a prefix of at most depth_limit characters from the letters/digits set; an instrument whose name contains none of those characters at the explored positions is invisible
+
+HTTP requests in this run (every attempt, retries included): 349  of which retries: 2
+  by group: {'control': 1, 'enumerate': 348}   (control = the GetInstrumentSearch/فولاد check run before every group)
+  by outcome class: {'OK': 347, 'CONN_CLOSED': 2}
+written: out_t1/probe_report.txt, probe_results.json, evidence_index.json, raw_* files
+
+################ t2
+probe_iran_sources_v2.1  2026-12-03 02:31:22 (Tehran)  READ-ONLY  attempts=3  samples=['فولاد', 'وبملت', 'اهرم']
+PROBE enumerate: GetInstrumentSearch prefix enumeration (no list endpoint assumed)
+CONTROL (GetInstrumentSearch/فولاد): OK  profile=A
+COVERAGE: COMPLETE_UNDER_ASSUMPTIONS
+- instruments found: 123  (LOWER BOUND of what search can reach; this is NOT the number of instruments in the market)
+- truncation criterion: suspect <=> reply length == M (max over all replies so far); M now = 73; CAP_NOT_OBSERVED (no reply proven truncated; largest reply M=73)
+- suspects: 2  verdicts: {'NOT_CONFIRMED': 2}
+- HTTP requests in this enumeration (retries INCLUDED): 137/2000  = 135 logical queries + 2 retries   (queries cut short by the budget during a retry: 0); control requests so far (separate, not in the budget): 1
+- answered from cache (no HTTP): 0   never queried (budget): 0   failed: 0 {}   cache: out_t2/enum_cache.json
+- per depth: {"1": {"prefixes": 43, "queried_ok": 43, "failed": 0, "not_queried_budget": 0, "from_cache_total_so_far": 0, "M_max_reply_len_now": 73, "replies_at_M": 2, "suspects": 2, "expanded": 2}, "2": {"prefixes": 86, "queried_ok": 86, "failed": 0, "not_queried_budget": 0, "from_cache_total_so_far": 0, "M_max_reply_len_now": 73, "replies_at_M": 2, "suspects": 0, "expanded": 0}}
+- audit of non-suspects: requested 10, checked 6, violations 0, row-missing 0
+- duplicate display names: 0 []   row fields: ['insCode', 'lVal18AFC', 'lVal30']
+- ASSUMPTIONS: results of a longer query are a subset of a shorter query's results; an instrument is reachable only through a prefix of at most depth_limit characters from the letters/digits set; an instrument whose name contains none of those characters at the explored positions is invisible
+
+HTTP requests in this run (every attempt, retries included): 138  of which retries: 2
+  by group: {'control': 1, 'enumerate': 137}   (control = the GetInstrumentSearch/فولاد check run before every group)
+  by outcome class: {'OK': 136, 'CONN_CLOSED': 2}
+written: out_t2/probe_report.txt, probe_results.json, evidence_index.json, raw_* files
+
+################ t3
+probe_iran_sources_v2.1  2026-12-03 02:31:32 (Tehran)  READ-ONLY  attempts=3  samples=['فولاد', 'وبملت', 'اهرم']
+PROBE enumerate: GetInstrumentSearch prefix enumeration (no list endpoint assumed)
+CONTROL (GetInstrumentSearch/فولاد): OK  profile=A
+COVERAGE: PARTIAL  <- BUDGET_EXHAUSTED: 286 prefixes were never queried | UNDECIDED: 6 suspects whose children were not all answered
+- instruments found: 114  (LOWER BOUND of what search can reach; this is NOT the number of instruments in the market)
+- truncation criterion: suspect <=> reply length == M (max over all replies so far); M now = 25; CAP_CONFIRMED_BY_CHILD_PROOF (cap=25)
+- suspects: 7  verdicts: {'PROVEN': 1, 'UNDECIDED': 6}
+- HTTP requests in this enumeration (retries INCLUDED): 60/60  = 58 logical queries + 2 retries   (queries cut short by the budget during a retry: 0); control requests so far (separate, not in the budget): 1
+- answered from cache (no HTTP): 0   never queried (budget): 286   failed: 0 {}   cache: out_t3/enum_cache.json
+- per depth: {"1": {"prefixes": 43, "queried_ok": 43, "failed": 0, "not_queried_budget": 0, "from_cache_total_so_far": 0, "M_max_reply_len_now": 25, "replies_at_M": 7, "suspects": 7, "expanded": 7}, "2": {"prefixes": 301, "queried_ok": 15, "failed": 0, "not_queried_budget": 286, "from_cache_total_so_far": 0, "M_max_reply_len_now": 25, "replies_at_M": 7, "suspects": 0, "expanded": 0}}
+- audit of non-suspects: requested 5, checked 0, violations 0, row-missing 0
+- duplicate display names: 0 []   row fields: ['insCode', 'lVal18AFC', 'lVal30']
+- ASSUMPTIONS: results of a longer query are a subset of a shorter query's results; an instrument is reachable only through a prefix of at most depth_limit characters from the letters/digits set; an instrument whose name contains none of those characters at the explored positions is invisible
+
+HTTP requests in this run (every attempt, retries included): 61  of which retries: 2
+  by group: {'control': 1, 'enumerate': 60}   (control = the GetInstrumentSearch/فولاد check run before every group)
+  by outcome class: {'OK': 59, 'CONN_CLOSED': 2}
+written: out_t3/probe_report.txt, probe_results.json, evidence_index.json, raw_* files
+
+################ t4
+probe_iran_sources_v2.1  2026-12-03 02:31:42 (Tehran)  READ-ONLY  attempts=3  samples=['فولاد', 'وبملت', 'اهرم']
+PROBE enumerate: GetInstrumentSearch prefix enumeration (no list endpoint assumed)
+CONTROL (GetInstrumentSearch/فولاد): OK  profile=A
+COVERAGE: PARTIAL  <- DEPTH_LIMIT: 7 suspected-truncated prefixes at depth 1 were not expanded (instruments below them may be missing)
+- instruments found: 114  (LOWER BOUND of what search can reach; this is NOT the number of instruments in the market)
+- truncation criterion: suspect <=> reply length == M (max over all replies so far); M now = 25; CAP_PLATEAU_UNPROVEN (>=2 different replies with exactly M=25 rows, no child proof yet)
+- suspects: 7  verdicts: {'NOT_EXPANDED_DEPTH_LIMIT': 7}
+- HTTP requests in this enumeration (retries INCLUDED): 45/2000  = 43 logical queries + 2 retries   (queries cut short by the budget during a retry: 0); control requests so far (separate, not in the budget): 1
+- answered from cache (no HTTP): 0   never queried (budget): 0   failed: 0 {}   cache: out_t4/enum_cache.json
+- per depth: {"1": {"prefixes": 43, "queried_ok": 43, "failed": 0, "not_queried_budget": 0, "from_cache_total_so_far": 0, "M_max_reply_len_now": 25, "replies_at_M": 7, "suspects": 7, "expanded": 0}}
+- audit of non-suspects: requested 5, checked 0, violations 0, row-missing 0
+- duplicate display names: 0 []   row fields: ['insCode', 'lVal18AFC', 'lVal30']
+- ASSUMPTIONS: results of a longer query are a subset of a shorter query's results; an instrument is reachable only through a prefix of at most depth_limit characters from the letters/digits set; an instrument whose name contains none of those characters at the explored positions is invisible
+
+HTTP requests in this run (every attempt, retries included): 46  of which retries: 2
+  by group: {'control': 1, 'enumerate': 45}   (control = the GetInstrumentSearch/فولاد check run before every group)
+  by outcome class: {'OK': 44, 'CONN_CLOSED': 2}
+written: out_t4/probe_report.txt, probe_results.json, evidence_index.json, raw_* files
+
+################ t5
+probe_iran_sources_v2.1  2026-12-03 02:31:52 (Tehran)  READ-ONLY  attempts=3  samples=['فولاد', 'وبملت']
+PROBE enumerate: GetInstrumentSearch prefix enumeration (no list endpoint assumed)
+CONTROL (GetInstrumentSearch/فولاد): OK  profile=A
+COVERAGE: COMPLETE_UNDER_ASSUMPTIONS
+- instruments found: 123  (LOWER BOUND of what search can reach; this is NOT the number of instruments in the market)
+- truncation criterion: suspect <=> reply length == M (max over all replies so far); M now = 25; CAP_CONFIRMED_BY_CHILD_PROOF (cap=25)
+- suspects: 7  verdicts: {'PROVEN': 7}
+- HTTP requests in this enumeration (retries INCLUDED): 346/2000  = 344 logical queries + 2 retries   (queries cut short by the budget during a retry: 0); control requests so far (separate, not in the budget): 1
+- answered from cache (no HTTP): 0   never queried (budget): 0   failed: 0 {}   cache: out_t5/enum_cache.json
+- per depth: {"1": {"prefixes": 43, "queried_ok": 43, "failed": 0, "not_queried_budget": 0, "from_cache_total_so_far": 0, "M_max_reply_len_now": 25, "replies_at_M": 7, "suspects": 7, "expanded": 7}, "2": {"prefixes": 301, "queried_ok": 301, "failed": 0, "not_queried_budget": 0, "from_cache_total_so_far": 0, "M_max_reply_len_now": 25, "replies_at_M": 7, "suspects": 0, "expanded": 0}}
+- audit of non-suspects: requested 3, checked 0, violations 0, row-missing 0
+- duplicate display names: 0 []   row fields: ['insCode', 'lVal18AFC', 'lVal30']
+- ASSUMPTIONS: results of a longer query are a subset of a shorter query's results; an instrument is reachable only through a prefix of at most depth_limit characters from the letters/digits set; an instrument whose name contains none of those characters at the explored positions is invisible
+PROBE types: stock / fund / rights evidence (identity fields, ISIN, name hints)
+CONTROL (GetInstrumentSearch/فولاد): OK  profile=A
+- sample وبملت: cannot resolve (BAD_JSON (HTTP 200 but body is not JSON (JSONDecodeError); first bytes: b'<html>captcha</html>'))
+- name-hint groups in enumeration: {'stock?': 98, 'rights?': 13, 'fund?': 12} (hints are heuristics, not classification)
+- fields whose value sets are DISJOINT between the name-hint groups (candidate classifiers; verify against your own knowledge of each sample):
+    cSecVal: {"stock?": ["300"], "rights?": ["311"], "fund?": ["400"]}
+
+HTTP requests in this run (every attempt, retries included): 369  of which retries: 2
+  by group: {'control': 2, 'enumerate': 346, 'types': 21}   (control = the GetInstrumentSearch/فولاد check run before every group)
+  by outcome class: {'OK': 366, 'CONN_CLOSED': 2, 'BAD_JSON': 1}
+written: out_t5/probe_report.txt, probe_results.json, evidence_index.json, raw_* files
+
+################ t6
+probe_iran_sources_v2.1  2026-12-03 02:32:02 (Tehran)  READ-ONLY  attempts=3  samples=['فولاد', 'وبملت', 'اهرم']
+PROBE enumerate: GetInstrumentSearch prefix enumeration (no list endpoint assumed)
+CONTROL (GetInstrumentSearch/فولاد): OK  profile=A
+COVERAGE: PARTIAL  <- FAILED_PREFIXES: 1 prefixes failed after retries (network/BAD_JSON/BAD_SHAPE); re-run resumes them
+- instruments found: 122  (LOWER BOUND of what search can reach; this is NOT the number of instruments in the market)
+- truncation criterion: suspect <=> reply length == M (max over all replies so far); M now = 25; CAP_CONFIRMED_BY_CHILD_PROOF (cap=25)
+- suspects: 6  verdicts: {'PROVEN': 6}
+- HTTP requests in this enumeration (retries INCLUDED): 303/2000  = 301 logical queries + 2 retries   (queries cut short by the budget during a retry: 0); control requests so far (separate, not in the budget): 1
+- answered from cache (no HTTP): 0   never queried (budget): 0   failed: 1 {'ف': 'BAD_JSON'}   cache: out_t6/enum_cache.json
+- per depth: {"1": {"prefixes": 43, "queried_ok": 42, "failed": 1, "not_queried_budget": 0, "from_cache_total_so_far": 0, "M_max_reply_len_now": 25, "replies_at_M": 6, "suspects": 6, "expanded": 6}, "2": {"prefixes": 258, "queried_ok": 258, "failed": 0, "not_queried_budget": 0, "from_cache_total_so_far": 0, "M_max_reply_len_now": 25, "replies_at_M": 6, "suspects": 0, "expanded": 0}}
+- audit of non-suspects: requested 3, checked 0, violations 0, row-missing 0
+- duplicate display names: 0 []   row fields: ['insCode', 'lVal18AFC', 'lVal30']
+- ASSUMPTIONS: results of a longer query are a subset of a shorter query's results; an instrument is reachable only through a prefix of at most depth_limit characters from the letters/digits set; an instrument whose name contains none of those characters at the explored positions is invisible
+
+HTTP requests in this run (every attempt, retries included): 304  of which retries: 2
+  by group: {'control': 1, 'enumerate': 303}   (control = the GetInstrumentSearch/فولاد check run before every group)
+  by outcome class: {'OK': 301, 'CONN_CLOSED': 2, 'BAD_JSON': 1}
+written: out_t6/probe_report.txt, probe_results.json, evidence_index.json, raw_* files
+
+################ t7
+probe_iran_sources_v2.1  2026-12-03 02:32:13 (Tehran)  READ-ONLY  attempts=3  samples=['فولاد', 'وبملت', 'وبملتح']
+PROBE enumerate: GetInstrumentSearch prefix enumeration (no list endpoint assumed)
+CONTROL (GetInstrumentSearch/فولاد): OK  profile=A
+COVERAGE: COMPLETE_UNDER_ASSUMPTIONS
+- instruments found: 123  (LOWER BOUND of what search can reach; this is NOT the number of instruments in the market)
+- truncation criterion: suspect <=> reply length == M (max over all replies so far); M now = 25; CAP_CONFIRMED_BY_CHILD_PROOF (cap=25)
+- suspects: 7  verdicts: {'PROVEN': 7}
+- HTTP requests in this enumeration (retries INCLUDED): 346/2000  = 344 logical queries + 2 retries   (queries cut short by the budget during a retry: 0); control requests so far (separate, not in the budget): 1
+- answered from cache (no HTTP): 0   never queried (budget): 0   failed: 0 {}   cache: out_t7/enum_cache.json
+- per depth: {"1": {"prefixes": 43, "queried_ok": 43, "failed": 0, "not_queried_budget": 0, "from_cache_total_so_far": 0, "M_max_reply_len_now": 25, "replies_at_M": 7, "suspects": 7, "expanded": 7}, "2": {"prefixes": 301, "queried_ok": 301, "failed": 0, "not_queried_budget": 0, "from_cache_total_so_far": 0, "M_max_reply_len_now": 25, "replies_at_M": 7, "suspects": 0, "expanded": 0}}
+- audit of non-suspects: requested 5, checked 0, violations 0, row-missing 0
+- duplicate display names: 0 []   row fields: ['insCode', 'lVal18AFC', 'lVal30']
+- ASSUMPTIONS: results of a longer query are a subset of a shorter query's results; an instrument is reachable only through a prefix of at most depth_limit characters from the letters/digits set; an instrument whose name contains none of those characters at the explored positions is invisible
+PROBE types: stock / fund / rights evidence (identity fields, ISIN, name hints)
+CONTROL (GetInstrumentSearch/فولاد): OK  profile=A
+- name-hint groups in enumeration: {'stock?': 98, 'rights?': 13, 'fund?': 12} (hints are heuristics, not classification)
+- fields whose value sets are DISJOINT between the name-hint groups (candidate classifiers; verify against your own knowledge of each sample):
+    cSecVal: {"stock?": ["300"], "rights?": ["311"], "fund?": ["400"]}
+PROBE daily: GetClosingPriceDailyList (all days) + no-trade criterion
+CONTROL (GetInstrumentSearch/فولاد): OK  profile=A
+    no-trade check: {'rows': 4694, 'no_trade_by_criterion': 414, 'mixed_signal_rows': 0, 'mixed_dates': [], 'criterion_rows_pClosing==priceYesterday': 414, 'criterion_rows_priceFirst_nonzero': 1}
+    no-trade check: {'rows': 4694, 'no_trade_by_criterion': 414, 'mixed_signal_rows': 0, 'mixed_dates': [], 'criterion_rows_pClosing==priceYesterday': 414, 'criterion_rows_priceFirst_nonzero': 1}
+    no-trade check: {'rows': 4694, 'no_trade_by_criterion': 414, 'mixed_signal_rows': 0, 'mixed_dates': [], 'criterion_rows_pClosing==priceYesterday': 414, 'criterion_rows_priceFirst_nonzero': 1}
+PROBE intraday: real trade lists (retry; every day reported with its outcome class)
+CONTROL (GetInstrumentSearch/فولاد): OK  profile=A
+Only REAL trade rows count. A failed or empty day is reported as such and nothing is filled in.
+  فولاد trade_today: NOT_FOUND_404 n=None ENDPOINT_PROBABLY_ABSENT
+  فولاد chartdata_D: NOT_FOUND_404 n=None ENDPOINT_PROBABLY_ABSENT
+  -> فولاد: oldest probed day WITH real trades = 20261103; inconclusive (network) days = ['20180916']
+  وبملت trade_today: NOT_FOUND_404 n=None ENDPOINT_PROBABLY_ABSENT
+  وبملت chartdata_D: NOT_FOUND_404 n=None ENDPOINT_PROBABLY_ABSENT
+  -> وبملت: oldest probed day WITH real trades = 20261103; inconclusive (network) days = ['20180916']
+PROBE list: MarketWatch candidates (retry + header profiles A,B)
+CONTROL (GetInstrumentSearch/فولاد): OK  profile=A
+- marketwatch_all_types: WORKS | class=OK attempts=2 profile=A n=1 fields=['insCode']
+- marketwatch_type1: WORKS | class=OK attempts=2 profile=A n=1 fields=['insCode']
+- marketwatch_plain: WORKS | class=OK attempts=2 profile=A n=1 fields=['insCode']
+
+HTTP requests in this run (every attempt, retries included): 422  of which retries: 9
+  by group: {'control': 5, 'enumerate': 346, 'types': 23, 'daily': 6, 'intraday': 36, 'list': 6}   (control = the GetInstrumentSearch/فولاد check run before every group)
+  by outcome class: {'OK': 407, 'CONN_CLOSED': 11, 'NOT_FOUND_404': 4}
+written: out_t7/probe_report.txt, probe_results.json, evidence_index.json, raw_* files
