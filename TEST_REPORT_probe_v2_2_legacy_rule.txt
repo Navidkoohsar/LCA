@@ -1,0 +1,26 @@
+TEST REPORT - probe_iran_sources_v2_2.py, legacy (v2.1) suspect rule in analyze_cache (OFFLINE, mock only; no request to TSETMC; iran_bridge.py md5 8dfe0ea5008913e0bb77c72624483d02 unchanged; LCA/protocol/databases untouched)
+
+1. WHAT THE REAL v2.1 RULE IS (read from probe_iran_sources_v2_1.py, probe_enumerate):
+   after querying depth d:  M = max(len(v) for v in replies.values())   -> maximum over ALL replies obtained so far (all depths, including depth d itself)
+   suspect(p at depth d) <=> len(reply(p)) == M
+   M is cumulative and is NOT reset per depth. The `run_m` in analyze_cache() was defined outside the depth loop on purpose: it reproduces exactly that (on a fresh run M at depth d = max over depths 1..d).
+   Therefore NO change to the legacy computation was made - changing it to per-level would have made v2.2 disagree with what v2.1 actually did. I only made the code comment and report wording explicit ("CUMULATIVE max ... never reset per depth").
+
+2. MOCK (mock6_for_test.py): depth 1 = 42 rows for each of the 43 letters (exactly fills a cap of 42 -> complete); depth 2 = 40-row children (215 of them) that are SUBSETS of the parent; depth 3 consistent. No child lies outside its parent -> truncation is never proven.
+
+3. DIFFERENTIAL TEST - the REAL v2.1 script vs v2.2 analyze-cache on the same cache (0 HTTP):
+   v2.1 (live run on mock6): suspects per depth {1: 43, 2: 0}, M=42, CAP_NOT_OBSERVED, verdicts {NOT_CONFIRMED: 43}.
+   v2.2 --analyze-cache on that v2.1 cache: legacy_by_depth {1: 43, 2: 0}, level maxima {1: 42, 2: 40}, K=None, status TRUNCATION_NOT_PROVEN. IDENTICAL.
+   Independent recomputation: depth 1 cumulative M=42, 43 suspects; depth 2 cumulative M=42, 0 suspects, 215 prefixes with 40 rows.
+
+4. ANSWER TO "are the 40-row depth-2 prefixes identified correctly by the v2.1 rule?"
+   By the real v2.1 rule they are NOT suspects (40 != M=42), and v2.2 reproduces that faithfully. That is consistent only if the truncation length is the same at every depth. If the cap were per-depth (e.g. 40 at depth 2), those 215 replies would be truncated and v2.1 would have missed them.
+   v2.2 now makes this visible instead of hiding it: new informational list "per_level_only" (replies equal to the largest of THEIR OWN depth but below the global M and the threshold): 215 in the mock, level maxima {1: 42, 2: 40}.
+   Because nothing proves a constant cap, --enumerate and --expand now report COVERAGE: PARTIAL with reason UNTESTED_PER_DEPTH_CAP (only while no truncation is proven and such replies exist), and the assumption "truncation length does not depend on prefix depth" was added to the assumptions list.
+   Before the fix the same enumerate run printed COMPLETE_UNDER_ASSUMPTIONS; it now prints PARTIAL. The tool does not expand these 215 automatically; whether to do so is a decision after the real analyze-cache.
+   Once truncation IS proven (real data: K=40), the threshold rule len >= K covers them (regression below).
+
+5. SIDE FINDING: the real v2.1 audit on this mock checked 0 (pool restricted to depth-1 prefixes, all suspects) - the same defect seen in the user's real run, already fixed in v2.2 (CHECKED 30 here).
+
+6. REGRESSION (mock4 with 42-row prefixes, v2.1-style cache): analyze-cache unchanged (45 legacy suspects, 2 depth-limit, K=40, M=42, 53 threshold suspects); --expand --audit 30: 116 HTTP, audit pool 1880, CHECKED 30, 0 violations; 8 threshold suspects reported as COVERAGE_NOT_COMPLETE; re-run 0 HTTP. py_compile OK.
+Not tested: real server. The mock demonstrates logic only.
