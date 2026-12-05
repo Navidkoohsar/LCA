@@ -1,0 +1,1058 @@
+
+Path
+----
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Mod...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Ser...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Ser...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Ser...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Ser...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Ser...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Ser...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Ser...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Ser...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Mai...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Mai...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Mai...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Mai...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Mai...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Mai...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Mai...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Mai...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Mai...
+D:\forex\LCA\export\09 22 2026\finall\files\LCA_v117_s5_redesign_FIXED\LCA_v117_s5_redesign - Fixed\Mai...
+D:\forex\LCA\IranBridge\iran_anomaly_context_audit.py
+D:\forex\LCA\IranBridge\iran_anomaly_recheck.py
+D:\forex\LCA\IranBridge\iran_anomaly_third_audit.py
+D:\forex\LCA\IranBridge\iran_bridge.py
+D:\forex\LCA\IranBridge\iran_bridge.py
+D:\forex\LCA\IranBridge\iran_bridge.py
+D:\forex\LCA\IranBridge\iran_bridge.py
+D:\forex\LCA\IranBridge\iran_bridge.py
+D:\forex\LCA\IranBridge\iran_bridge.py
+D:\forex\LCA\IranBridge\iran_bridge.py
+D:\forex\LCA\IranBridge\iran_bridge.py
+D:\forex\LCA\IranBridge\iran_bridge.py
+D:\forex\LCA\IranBridge\iran_bridge.py
+D:\forex\LCA\IranBridge\iran_daily_sync.py
+D:\forex\LCA\IranBridge\iran_daily_sync.py
+D:\forex\LCA\IranBridge\iran_daily_sync.py
+D:\forex\LCA\IranBridge\iran_daily_sync.py
+D:\forex\LCA\IranBridge\iran_daily_sync_before_461_map.py
+D:\forex\LCA\IranBridge\iran_daily_sync_before_461_map.py
+D:\forex\LCA\IranBridge\iran_daily_sync_before_461_map.py
+D:\forex\LCA\IranBridge\iran_daily_sync_before_461_map.py
+D:\forex\LCA\IranBridge\iran_daily_sync_merged.py
+D:\forex\LCA\IranBridge\iran_daily_sync_merged.py
+D:\forex\LCA\IranBridge\iran_daily_sync_merged.py
+D:\forex\LCA\IranBridge\iran_daily_sync_merged.py
+D:\forex\LCA\IranBridge\iran_daily_sync_merged_retry.py
+D:\forex\LCA\IranBridge\iran_daily_sync_merged_retry.py
+D:\forex\LCA\IranBridge\iran_daily_sync_merged_retry.py
+D:\forex\LCA\IranBridge\iran_daily_sync_merged_retry.py
+D:\forex\LCA\IranBridge\iran_daily_sync_old.py
+D:\forex\LCA\IranBridge\iran_daily_sync_old.py
+D:\forex\LCA\IranBridge\iran_daily_sync_old.py
+D:\forex\LCA\IranBridge\iran_daily_sync_old.py
+D:\forex\LCA\IranBridge\iran_new_symbols_audit.py
+D:\forex\LCA\IranBridge\iran_new_symbols_audit.py
+D:\forex\LCA\IranBridge\iran_new_symbols_audit.py
+D:\forex\LCA\IranBridge\iran_new_symbols_audit.py
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\Liquidity.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LicenseConfig.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LicenseService.cs
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LicenseService.cs
+
+
+PS D:\forex\LCA\IranBridge> Get-ChildItem "D:\forex\LCA\LCA finall\project" -Recurse -Filter *.csproj -File | Select-Object -ExpandProperty FullName
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\LCA.csproj
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\LicenseTool\LicenseTool.csproj
+PS D:\forex\LCA\IranBridge> Get-ChildItem "D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01" -Recurse -File -Include *.cs,*.xaml | Where-Object { $_.FullName -notmatch '\\(bin|obj)\\' } | Select-String -Pattern 'LCA_IR|IranBridge|IranFeed|LivePrice|LiveData|D1|Daily|TimeFrame' | Select-Object Path,LineNumber,Line
+
+Path                                                                                                 LineN
+                                                                                                     umber
+----                                                                                                 -----
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs      50
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs     988
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs     994
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs    1006
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs    1009
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs    1053
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs    1279
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs    1281
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs    1282
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs    1298
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs    1304
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs    1307
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs    1314
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs    1374
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs    1437
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs    1469
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs    1478
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs    2665
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs    3082
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs    5657
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs     62
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs     80
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs     88
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs     89
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs     92
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs     95
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    135
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    154
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    187
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    261
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    265
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    281
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    322
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    323
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    328
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    329
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    336
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    339
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    340
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    350
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    351
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    363
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    366
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    367
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    379
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    383
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    438
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    477
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    490
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    497
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    631
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    742
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    840
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    911
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    914
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    915
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    939
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    954
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs    966
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1017
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1046
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1082
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1105
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1120
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1144
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1161
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1165
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1166
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1167
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1182
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1183
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1194
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1210
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1215
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1218
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1223
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1231
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1232
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1234
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1237
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1240
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1243
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1246
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1249
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1286
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1287
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1291
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1297
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1298
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1306
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1307
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1330
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1463
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1479
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1481
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1486
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1487
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1493
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1497
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1504
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1508
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1513
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1518
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1551
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1552
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1553
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1554
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1592
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1614
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1615
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1616
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1632
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1638
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1645
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1646
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1650
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1660
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1722
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1724
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1742
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1754
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   1771
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   2216
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   2218
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\CsvChartSession.cs   2221
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs     38
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs     39
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs     41
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs     44
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs     66
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs     68
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    149
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    154
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    156
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    157
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    158
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    189
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    199
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    203
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    204
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    210
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    216
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    217
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    218
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    220
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    223
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    270
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    406
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    408
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    420
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    451
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    628
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    629
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    641
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    644
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    672
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    675
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    679
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    684
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    706
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    707
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    708
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    709
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    743
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    746
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    749
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    771
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\S7SettingsPanel.cs    777
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\Liquidity.cs             25
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\Liquidity.cs             28
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\Liquidity.cs             93
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\Liquidity.cs             95
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\Liquidity.cs            107
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs        30
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs        48
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs        65
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs        86
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs       102
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs       110
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs       111
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs       112
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs       122
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs       123
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs       124
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs       248
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs       249
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs       251
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs       261
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs       265
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\StrategyModels.cs       297
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\SyntheticCandle.cs       17
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\TimeFrame.cs              3
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\Trade.cs                 31
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\Trade.cs                 34
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\Trade.cs                104
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Models\Trade.cs                105
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs      14
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs      24
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs      27
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs      44
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs      80
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs      93
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     106
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     127
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     147
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     162
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     179
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     182
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     183
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     184
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     199
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     239
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     240
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     242
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     250
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     251
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     275
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     281
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     282
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     286
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     516
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     517
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     519
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     521
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     526
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     527
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     531
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     575
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     578
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     580
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     605
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     607
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     634
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     637
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     638
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     641
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\AnalysisEngine.cs     648
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\BacktestEngine.cs      15
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\BacktestEngine.cs      24
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\BacktestEngine.cs      25
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\BacktestEngine.cs      26
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\BacktestEngine.cs      49
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\BacktestEngine.cs      72
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LicenseConfig.cs       11
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LicenseService.cs     135
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LicenseService.cs     137
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LicenseService.cs     275
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LicenseService.cs     276
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiquidityManager.cs   189
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiquidityManager.cs   199
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiquidityManager.cs   204
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiquidityManager.cs   205
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiquidityManager.cs   365
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiquidityManager.cs   366
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiquidityManager.cs   703
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiquidityManager.cs   736
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiquidityManager.cs   745
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs     46
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs     63
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs     81
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs     88
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs    113
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs    136
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs    137
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs    166
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs    198
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs    201
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs    204
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs    208
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs    220
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs    222
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs    226
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs    238
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs    249
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs    262
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs    329
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs    382
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs    524
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\S7BacktestHelper.cs    45
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\S7BacktestHelper.cs    59
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\S7BacktestHelper.cs    60
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\S7BacktestHelper.cs    61
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\S7BacktestHelper.cs    62
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\S7BacktestHelper.cs    63
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\S7BacktestHelper.cs    64
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\S7BacktestHelper.cs    65
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\SoundNotifier.cs       11
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs      8
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs     11
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs     14
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs     16
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs     77
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    121
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    129
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    135
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    149
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    155
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    170
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    171
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    172
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    175
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    196
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    197
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    307
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    313
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    314
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    318
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    342
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    346
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    356
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    361
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    391
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    395
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    405
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    410
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    449
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    453
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    463
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    468
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    493
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    497
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    505
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    509
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    516
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    517
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    519
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    524
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    549
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    553
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    563
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    568
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    588
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    592
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    602
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    607
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    618
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    622
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    623
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    625
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    631
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    648
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    649
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    652
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    668
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    669
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    672
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    687
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    688
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    691
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    715
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    718
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    745
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    771
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    798
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    818
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    837
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    839
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    866
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    879
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    904
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    972
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs    984
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1060
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1111
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1173
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1376
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1430
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1458
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1513
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1546
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1576
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1583
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1608
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1609
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1648
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1689
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1690
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1709
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1710
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1763
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1766
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1767
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1770
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1777
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1807
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1861
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1868
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1871
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1878
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1895
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1898
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1901
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1920
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1922
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1925
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1928
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1953
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1955
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1956
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1966
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1979
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   1998
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   2004
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   2005
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   2146
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   2148
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   2149
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   2156
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   2209
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   2213
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\TimeframeEngine.cs   2214
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   132
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   137
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   138
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   139
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   141
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   143
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   148
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   189
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   247
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   248
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   250
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   276
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   296
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   407
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   447
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   459
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   462
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   468
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   473
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   476
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   497
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   498
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   500
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   540
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   561
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   571
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   597
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   602
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   609
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   611
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   620
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   623
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   636
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   640
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   643
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   738
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   798
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   946
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...   999
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1164
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1166
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1251
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1255
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1256
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1260
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1327
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1369
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1371
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1372
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1374
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1390
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1411
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1414
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1415
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1462
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1464
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1468
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1470
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1473
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1474
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1475
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1476
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1477
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1478
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1479
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1480
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1481
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1482
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1483
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1484
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1550
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\CumulativeRibb...  1575
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\ITradingStrate...    33
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\LiquidityStrat...    63
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\LiquidityStrat...    79
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\LiquidityStrat...   268
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...    11
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...    16
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...    28
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...    36
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...    38
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...    39
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...    41
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...    48
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...    71
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...    82
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   123
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   147
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   158
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   189
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   190
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   228
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   249
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   269
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   271
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   300
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   314
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   364
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   405
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   437
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   441
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   443
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   445
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   480
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   485
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   491
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   497
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   498
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   499
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   500
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   501
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   526
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   549
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   568
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   610
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   614
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   621
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   627
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   649
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   775
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...   791
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...  1079
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...  1084
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\MultiTimeframe...  1165
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...    39
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...    41
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...    42
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...    44
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   116
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   131
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   153
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   188
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   209
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   229
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   231
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   260
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   355
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   367
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   368
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   369
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   370
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   371
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   435
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   445
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   461
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   701
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SeventhMultiTi...   777
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...    11
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...    33
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...    36
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...    38
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...    39
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...    41
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...    98
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   101
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   109
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   118
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   205
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   239
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   259
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   261
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   290
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   304
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   354
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   415
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   426
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   427
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   428
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   429
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   492
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   506
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   522
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   810
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\SixthMultiTime...   891
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\ThirdSignalLiq...    85
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\ThirdSignalLiq...   101
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Strategies\ThirdSignalLiq...   296
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Loc.cs                         117
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Loc.cs                         118
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.Persist.cs           69
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.Persist.cs          102
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.Persist.cs          121
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.S5.cs                56
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.S5.cs                59
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.S5.cs                82
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.S5.cs               120
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml                914
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml                917
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml                951
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml               1093
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml               1118
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs              26
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs              80
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs              85
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             101
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             102
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             108
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             109
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             135
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             140
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             194
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             196
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             472
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             485
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             487
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             517
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             731
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             736
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             738
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             740
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             745
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             747
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             749
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             762
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             763
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             810
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             812
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             815
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             816
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             821
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             824
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             825
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             839
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             860
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             904
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             911
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs             997
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1054
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1059
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1063
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1075
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1094
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1133
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1153
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1159
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1252
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1267
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1302
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1308
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1309
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1310
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1344
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1361
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1370
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1373
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1375
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1376
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1379
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1381
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1384
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1386
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1395
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1403
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1404
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1413
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1416
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1418
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1421
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1423
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1426
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1428
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1431
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1433
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1436
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1630
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1631
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1645
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1738
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1741
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1744
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1747
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1750
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1753
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1920
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1921
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1957
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1959
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1978
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1981
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            1982
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2007
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2011
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2013
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2095
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2220
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2408
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2410
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2413
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2518
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2520
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2537
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2538
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2539
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2563
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2565
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2567
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2572
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2573
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2574
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2603
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2768
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2774
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2777
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2779
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2781
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2783
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2792
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2795
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2797
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2799
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2801
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2803
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2813
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2815
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2816
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2817
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2819
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2821
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2958
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            2967
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3002
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3045
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3056
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3058
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3059
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3061
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3062
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3066
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3133
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3150
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3155
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3156
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3164
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3174
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3187
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3261
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3277
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3283
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3290
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3291
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3295
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3298
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3308
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3399
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3402
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3509
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3724
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3756
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3796
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3918
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3933
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3941
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3983
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            3994
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4036
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4306
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4322
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4325
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4330
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4331
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4337
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4341
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4346
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4352
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4356
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4370
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4376
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4418
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4437
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4438
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4439
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4440
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4478
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4498
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4499
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4500
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4876
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4878
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4900
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4902
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4908
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4910
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4953
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4971
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            4977
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            5019
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            5030
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            5031
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            5035
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            5044
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            5049
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            5050
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            5065
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            5066
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            5239
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            5242
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            5301
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            5302
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            5330
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            5346
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\MainWindow.xaml.cs            5351
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....     1
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....     4
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....    20
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   129
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   445
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   450
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   470
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   482
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   488
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   498
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   499
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   500
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   505
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   506
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   507
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   512
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   513
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   514
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   519
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   520
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   521
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   526
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   527
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   528
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   533
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   534
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   535
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   557
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   585
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   594
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   598
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   602
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   606
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   610
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   614
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   618
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   622
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   626
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   653
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   662
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   666
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   670
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   674
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   678
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   705
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   714
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   729
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   733
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   761
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   762
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   775
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   776
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   777
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   778
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   779
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   780
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   781
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   782
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   783
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   784
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   785
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   786
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   787
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   788
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   789
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   801
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   802
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   803
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   804
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   805
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   806
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   807
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   808
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   809
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   810
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   822
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   823
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   824
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   825
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   826
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   827
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   839
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   840
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   841
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   842
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   843
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   855
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   856
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   857
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   869
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   870
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   884
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   911
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   918
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   919
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   920
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   921
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   922
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   923
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   924
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   951
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   958
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   959
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   960
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   961
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   962
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   963
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   964
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   965
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   966
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   967
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   968
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....    11
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....    17
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....    26
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....    37
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....    41
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....    43
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....    49
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....    52
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....    57
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....    66
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   109
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   114
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   115
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   122
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   126
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   139
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   147
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   162
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   336
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   449
+D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\TimeframeSelectionWindow....   459
