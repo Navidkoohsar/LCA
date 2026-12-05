@@ -1,0 +1,738 @@
+﻿
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 50
+        /// </summary>
+        private string? _liveSymbol;
+        private double _liveBid, _liveAsk;
+        private DateTime _liveTime;
+        private bool _hasLiveInfo;
+        private string? _liveTf;   // تایم‌فریم فعال چارت (m1 = یک دقیقه، M1 = یک ماه، H1، D1، …)
+
+        /// <summary>
+        /// اطلاعات زنده‌ی بازار (نماد، Bid، Ask، زمان) که وقتی موس روی هیچ
+        /// کندلی نیست نمایش داده می‌شه — نماد و «LIVE» سبز، Bid قرمز،
+        /// Ask آبی، تاریخ/ساعت زرد. اگه فید زنده وصل نباشه (مثلاً در تب
+        /// CSV)، هیچ‌وقت صدا زده نمی‌شه و جعبه به رفتار قبلی (نمایش آخرین
+        /// کندل یا مخفی‌شدن) برمی‌گرده.
+        /// </summary>
+        public void SetLiveMarketInfo(string symbol, double bid, double ask, DateTime time, string? tfLabel = null)
+        {
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 988
+        private int[][]? ribbonIdx;
+        private List<Candle>? ribbonIdxFor;
+        private int ribbonIdxCount;
+        private DateTime ribbonIdxFirst, ribbonIdxLast;
+
+        // ----- نمایش/مخفی‌کردن ریبون اصلی و ریبون‌های تایم‌فریم بالاتر (D1/H4/H1) -----
+        private bool ribbonShown = true;
+        private readonly Dictionary<string, LCA.Strategies.HtfRibbonLayer> htfLayers = new();
+        private readonly HashSet<string> htfShown = new();
+        private static readonly Dictionary<string, Color> HtfBaseColors = new()
+        {
+            ["D1"] = Color.FromRgb(0xFF, 0x70, 0x43),
+            ["H4"] = Color.FromRgb(0x42, 0xA5, 0xF5),
+            ["H1"] = Color.FromRgb(0x66, 0xBB, 0x6A)
+        };
+
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 994
+        private bool ribbonShown = true;
+        private readonly Dictionary<string, LCA.Strategies.HtfRibbonLayer> htfLayers = new();
+        private readonly HashSet<string> htfShown = new();
+        private static readonly Dictionary<string, Color> HtfBaseColors = new()
+        {
+            ["D1"] = Color.FromRgb(0xFF, 0x70, 0x43),
+            ["H4"] = Color.FromRgb(0x42, 0xA5, 0xF5),
+            ["H1"] = Color.FromRgb(0x66, 0xBB, 0x6A)
+        };
+
+        public void SetRibbonShown(bool shown)
+        {
+            if (ribbonShown == shown) return;
+            ribbonShown = shown;
+            DrawChart();
+        }
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 1006
+            if (ribbonShown == shown) return;
+            ribbonShown = shown;
+            DrawChart();
+        }
+
+        public void SetHtfShown(bool d1, bool h4, bool h1)
+        {
+            var now = new HashSet<string>();
+            if (d1) now.Add("D1");
+            if (h4) now.Add("H4");
+            if (h1) now.Add("H1");
+            if (now.SetEquals(htfShown)) return;
+            htfShown.Clear();
+            foreach (var n in now) htfShown.Add(n);
+            DrawChart();
+        }
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 1009
+        }
+
+        public void SetHtfShown(bool d1, bool h4, bool h1)
+        {
+            var now = new HashSet<string>();
+            if (d1) now.Add("D1");
+            if (h4) now.Add("H4");
+            if (h1) now.Add("H1");
+            if (now.SetEquals(htfShown)) return;
+            htfShown.Clear();
+            foreach (var n in now) htfShown.Add(n);
+            DrawChart();
+        }
+
+        /// <summary>خطوط ریبون تایم‌فریم‌های بالاتر؛ null = همه پاک می‌شوند.</summary>
+        public void SetHtfLayers(IEnumerable<LCA.Strategies.HtfRibbonLayer>? layers)
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 1053
+        private void DrawHtfRibbons(int firstIndex, int endIndex, double minPrice, double maxPrice,
+            double chartHeight, double step, double chartWidth)
+        {
+            if (htfShown.Count == 0 || htfLayers.Count == 0 || candles.Count == 0) return;
+            double d = Math.Max(2.5, Math.Min(4.0, step * 0.4));
+            foreach (var name in new[] { "D1", "H4", "H1" })
+            {
+                if (!htfShown.Contains(name) || !htfLayers.TryGetValue(name, out var layer) || layer.Starts.Length == 0) continue;
+                var baseC = HtfBaseColors[name];
+                var brushes = new SolidColorBrush[layer.Lines.Length];
+                for (int k = 0; k < brushes.Length; k++)
+                {
+                    double w = Math.Max(0.0, 0.5 - 0.09 * k);   // خط سریع‌تر روشن‌تر
+                    var c = Color.FromRgb((byte)(baseC.R + (255 - baseC.R) * w), (byte)(baseC.G + (255 - baseC.G) * w), (byte)(baseC.B + (255 - baseC.B) * w));
+                    brushes[k] = new SolidColorBrush(c);
+                }
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 1279
+            if (_brokerAnchor.HasValue)
+                return _brokerAnchor.Value + (DateTime.UtcNow - _brokerAnchorUtc);
+            return _clockNow > DateTime.MinValue ? _clockNow : DateTime.Now;
+        }
+
+        public void UpdateLastCandleRemaining(string timeframeTag)
+        {
+            if (!string.IsNullOrWhiteSpace(timeframeTag))
+                _remainingTfTag = timeframeTag;
+
+            EnsureRemainTimer();
+
+            if (candles == null || candles.Count == 0) return;
+            var last = candles[^1];
+            if (last.IsComplete)
+            {
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 1281
+            return _clockNow > DateTime.MinValue ? _clockNow : DateTime.Now;
+        }
+
+        public void UpdateLastCandleRemaining(string timeframeTag)
+        {
+            if (!string.IsNullOrWhiteSpace(timeframeTag))
+                _remainingTfTag = timeframeTag;
+
+            EnsureRemainTimer();
+
+            if (candles == null || candles.Count == 0) return;
+            var last = candles[^1];
+            if (last.IsComplete)
+            {
+                last.RemainingText = "";
+                return;
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 1282
+        }
+
+        public void UpdateLastCandleRemaining(string timeframeTag)
+        {
+            if (!string.IsNullOrWhiteSpace(timeframeTag))
+                _remainingTfTag = timeframeTag;
+
+            EnsureRemainTimer();
+
+            if (candles == null || candles.Count == 0) return;
+            var last = candles[^1];
+            if (last.IsComplete)
+            {
+                last.RemainingText = "";
+                return;
+            }
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 1298
+
+            DateTime nowRef = RefNow();
+
+            // پایانِ دقیقِ همین کندلِ سایکل (از موتور تایم‌فریم): برای ۲-روزه، هفتگی، ماهانه، سالانه و ...
+            // دقیقاً تا انتهای خودِ کندلِ سایکل می‌شمارد، نه تا انتهای کندلِ پایه‌ی فید.
+            DateTime expected = last.ExpectedEnd ?? TimeframeEngine.GetGroupExpectedEnd(last.Time, _remainingTfTag, WeekendTrading);
+
+            if (expected <= nowRef)
+            {
+                // کندلِ بعدی هنوز نرسیده. برای دقیقه/ساعت اگر فقط کمی از موعد گذشته (تاخیر فید) به پنجره‌ی بعدی می‌رویم؛
+                // اگر بیشتر از یک پنجره گذشته (آخر هفته/تعطیلی) شمارنده‌ی جعلی نشان نمی‌دهیم.
+                char u = TimeframeEngine.ResolveUnit(_remainingTfTag);
+                if (u == 'm' || u == 'H')
+                {
+                    TimeframeEngine.GetCandleWindow(nowRef, _remainingTfTag, out DateTime ps, out DateTime e2);
+                    if (nowRef - expected < e2 - ps) expected = e2;
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 1304
+
+            if (expected <= nowRef)
+            {
+                // کندلِ بعدی هنوز نرسیده. برای دقیقه/ساعت اگر فقط کمی از موعد گذشته (تاخیر فید) به پنجره‌ی بعدی می‌رویم؛
+                // اگر بیشتر از یک پنجره گذشته (آخر هفته/تعطیلی) شمارنده‌ی جعلی نشان نمی‌دهیم.
+                char u = TimeframeEngine.ResolveUnit(_remainingTfTag);
+                if (u == 'm' || u == 'H')
+                {
+                    TimeframeEngine.GetCandleWindow(nowRef, _remainingTfTag, out DateTime ps, out DateTime e2);
+                    if (nowRef - expected < e2 - ps) expected = e2;
+                }
+            }
+
+            last.RemainingText = expected <= nowRef
+                ? "Closed"
+                : TimeframeEngine.FormatRemainingSpan(expected, nowRef, _remainingTfTag, WeekendTrading);
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 1307
+                // کندلِ بعدی هنوز نرسیده. برای دقیقه/ساعت اگر فقط کمی از موعد گذشته (تاخیر فید) به پنجره‌ی بعدی می‌رویم؛
+                // اگر بیشتر از یک پنجره گذشته (آخر هفته/تعطیلی) شمارنده‌ی جعلی نشان نمی‌دهیم.
+                char u = TimeframeEngine.ResolveUnit(_remainingTfTag);
+                if (u == 'm' || u == 'H')
+                {
+                    TimeframeEngine.GetCandleWindow(nowRef, _remainingTfTag, out DateTime ps, out DateTime e2);
+                    if (nowRef - expected < e2 - ps) expected = e2;
+                }
+            }
+
+            last.RemainingText = expected <= nowRef
+                ? "Closed"
+                : TimeframeEngine.FormatRemainingSpan(expected, nowRef, _remainingTfTag, WeekendTrading);
+            // فقط لیبل را تازه کن بدون redraw سنگین اگر ممکن — فعلاً DrawChart
+            DrawChart();
+        }
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 1314
+                }
+            }
+
+            last.RemainingText = expected <= nowRef
+                ? "Closed"
+                : TimeframeEngine.FormatRemainingSpan(expected, nowRef, _remainingTfTag, WeekendTrading);
+            // فقط لیبل را تازه کن بدون redraw سنگین اگر ممکن — فعلاً DrawChart
+            DrawChart();
+        }
+
+        private void EnsureRemainTimer()
+        {
+            if (_remainTimer != null) return;
+            _remainTimer = new System.Windows.Threading.DispatcherTimer
+            {
+                Interval = TimeSpan.FromSeconds(1)
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 1374
+
+            var last = candles[^1];
+            DateTime ws = last.Time;
+            DateTime? we = last.ExpectedEnd;
+            if (we == null && !string.IsNullOrWhiteSpace(_remainingTfTag))
+                we = TimeframeEngine.GetGroupExpectedEnd(ws, _remainingTfTag, WeekendTrading);
+            if (we == null) return;
+
+            DateTime rawLastTime = raw[^1].Time;
+
+            if (rawLastTime >= we.Value)
+            {
+                // دوره‌ی جدید شروع شده: کندل جدید از we
+                var agg = AggregateRaw(raw, we.Value, DateTime.MaxValue);
+                if (agg == null) return;
+                agg.Index = candles.Count;
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 1437
+                Close = raw[lastIdx].Close,
+                IsComplete = false
+            };
+        }
+
+        public void ApplyLiveBar(Candle bar, string? timeframeTag = null)
+        {
+            if (candles == null)
+                candles = new List<Candle>();
+
+            if (candles.Count == 0)
+            {
+                bar.Index = 0;
+                bar.IsComplete = false;
+                candles.Add(bar);
+                DrawChart();
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 1469
+            //
+            // حالا به‌جای حدسِ «همون ساعتِ تقویمی»، از GetCandleWindow
+            // استفاده می‌کنیم — که طولِ واقعیِ کندلِ تایم‌فریمِ فعال رو
+            // می‌دونه — تا دقیقاً بفهمیم bar.Time هنوز توی همون بازه‌ی
+            // زمانیِ کندلِ last هست یا واقعاً یک دوره‌ی جدید شروع شده.
+            string? tag = !string.IsNullOrWhiteSpace(timeframeTag) ? timeframeTag : _remainingTfTag;
+
+            bool samePeriod;
+            if (last.Time == bar.Time)
+            {
+                samePeriod = true;
+            }
+            else if (!string.IsNullOrWhiteSpace(tag))
+            {
+                TimeframeEngine.GetCandleWindow(last.Time, tag, out DateTime periodStart, out DateTime periodEnd);
+                samePeriod = bar.Time >= periodStart && bar.Time < periodEnd;
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 1478
+            {
+                samePeriod = true;
+            }
+            else if (!string.IsNullOrWhiteSpace(tag))
+            {
+                TimeframeEngine.GetCandleWindow(last.Time, tag, out DateTime periodStart, out DateTime periodEnd);
+                samePeriod = bar.Time >= periodStart && bar.Time < periodEnd;
+            }
+            else
+            {
+                // اگر تگِ تایم‌فریم هنوز مشخص نیست، محتاط باش: فقط
+                // برابریِ دقیقِ زمان رو «همون کندل» حساب کن، نه حدس.
+                samePeriod = false;
+            }
+
+            if (samePeriod)
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 2665
+                    false));
+
+
+            panel.Children.Add(
+                CreateTooltipText(
+                    $"Timeframe/Cycle : {liquidity.CycleLength}",
+                    false));
+
+
+            panel.Children.Add(
+                CreateTooltipText(
+                    $"Phase : {liquidity.Phase}",
+                    false));
+
+
+            panel.Children.Add(
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 3082
+                    false));
+
+
+            panel.Children.Add(
+                CreateTooltipText(
+                    $"Timeframe : {trade.Timeframe}",
+                    false));
+
+
+            panel.Children.Add(
+                CreateTooltipText(
+                    $"Price : {FmtPrice(currentPrice)}",
+                    false));
+
+
+            panel.Children.Add(
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Controls\ChartView.xaml.cs | LINE: 5657
+                    StrokeThickness = 1,
+                    IsHitTestVisible = false
+                });
+            }
+
+            // عمودی: حدود هر 24 کندل (استاندارد H1 / Daily)
+            // با زوم خیلی نزدیک متراکم‌تر، با زوم دور خلوت‌تر
+            int candleStep = 24;
+            if (step >= 20) candleStep = 12;
+            else if (step >= 12) candleStep = 24;
+            else if (step >= 6) candleStep = 48;
+            else if (step >= 2) candleStep = 96;
+            else candleStep = 240;
+
+            // کل ناحیه قابل‌مشاهده روی صفحه (حتی خارج از محدوده کندل‌ها هنگام pan)
+            double leftIdx = (-horizontalOffset - CandleWidth) / Math.Max(step, 0.001);
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 46
+
+        private static readonly (string tag, string fileName)[] BiasFileMap =
+        {
+            ("MN1", "hist_mn1.csv"),
+            ("W1",  "hist_w1.csv"),
+            ("D1",  "hist_d1.csv"),
+            ("H4",  "hist_h4.csv"),
+            ("H1",  "hist_h1.csv"),
+            // استراتژی ۶ (S6: H4→H1→M30→M15) — فایل‌های جدا از H4/H1
+            // استراتژی ۵، چون تعداد کندلِ درخواستی‌شان می‌تواند فرق کند.
+            ("H4B", "hist_h4b.csv"),
+            ("H1B", "hist_h1b.csv"),
+            ("M30", "hist_m30.csv"),
+            ("M15", "hist_m15.csv"),
+        };
+        private string _lastBarContent = "";
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 63
+
+        public string Symbol { get; set; } = "";
+
+        /// <summary>Symbol sent in REQ_HISTORY: "AUTO" = keep whatever symbol the EA's chart has.</summary>
+        private string SymbolOrAuto => string.IsNullOrWhiteSpace(Symbol) ? "AUTO" : Symbol;
+        public string Timeframe { get; set; } = "H1";
+
+        /// <summary>
+        /// مقادیرِ واقعیِ همین نماد که مستقیم از MetaTrader اومدن (نه حدسی
+        /// از روی قیمت) — چون ContractSize بین بروکر/حساب‌های مختلف واقعاً
+        /// فرق می‌کنه (مثلاً طلا یه‌جا ۱۰۰ باشه، جای دیگه ۱)، حدس‌زدنش از
+        /// روی قیمت باعث می‌شد سود/زیانِ بک‌تست با معاملات واقعیِ متاتریدر
+        /// یکی نشه.
+        /// </summary>
+        public double ContractSize { get; private set; }
+        public double MinLot { get; private set; }
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 81
+        public bool HasSymbolSpec { get; private set; }
+        public string ProfitCurrency { get; private set; } = "USD";
+        public double UsdConversionFactor { get; private set; } = 1.0;
+
+        /// <summary>
+        /// تعداد کندلِ درخواستی برای هر تایم‌فریمِ بایاسِ بومی (MN1/W1/D1/H4/H1).
+        /// قابل‌تنظیم از UI کنار دکمه‌های Load — پیش‌فرض‌ها طوری انتخاب شدن
+        /// که هم برای تشخیص روند کافی باشن، هم لود کردنش سریع بمونه (به‌جای
+        /// گرفتن کل تاریخچه‌ی موجود که کند می‌شد).
+        /// </summary>
+        public int BiasMonthlyBars { get; set; } = 100;
+        public int BiasWeeklyBars { get; set; } = 400;
+        public int BiasDailyBars { get; set; } = 2000;
+        public int BiasH4Bars { get; set; } = 200;
+        public int BiasH1Bars { get; set; } = 800;
+
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 88
+        /// که هم برای تشخیص روند کافی باشن، هم لود کردنش سریع بمونه (به‌جای
+        /// گرفتن کل تاریخچه‌ی موجود که کند می‌شد).
+        /// </summary>
+        public int BiasMonthlyBars { get; set; } = 100;
+        public int BiasWeeklyBars { get; set; } = 400;
+        public int BiasDailyBars { get; set; } = 2000;
+        public int BiasH4Bars { get; set; } = 200;
+        public int BiasH1Bars { get; set; } = 800;
+
+        /// <summary>
+        /// تعداد کندلِ درخواستی برای ۴ تایم‌فریمِ بایاسِ استراتژی ۶
+        /// (H4/H1/M30/M15) — جدا از BiasH4Bars/BiasH1Bars استراتژی ۵، چون
+        /// دو استراتژی می‌توانند هم‌زمان با تعداد کندلِ متفاوت پیکربندی
+        /// شوند. پیش‌فرض‌ها طبق درخواست: H4=800, H1=200, M30=100, M15=100.
+        /// </summary>
+        public int Bias6H4Bars { get; set; } = 800;
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 113
+
+        private string BiasRequestLine
+        {
+            get
+            {
+                return $"REQ_BIAS|{BiasMonthlyBars}|{BiasWeeklyBars}|{BiasDailyBars}|{BiasH4Bars}|{BiasH1Bars}|{Bias6H4Bars}|{Bias6H1Bars}|{Bias6M30Bars}|{Bias6M15Bars}|{(UseAllBiasReceivedBars ? "ALL_RECEIVED" : "LIMITED")}\n";
+            }
+        }
+        public int HistoryBars { get; set; } = 0; // 0 = from EA: full history or the InpHistoryBars setting
+        public int Port { get; set; } = 8890; // unused in file mode; kept for UI
+        public bool IsListening { get; private set; }
+        public bool IsClientConnected { get; private set; }
+
+        public string FeedFolder { get; private set; } = "";
+
+        public event Action<string>? StatusChanged;
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 136
+        /// وقتی لیستِ نمادهای Market Watch از EA برسه (پاسخ به RequestSymbolList).
+        /// </summary>
+        public event Action<List<string>>? SymbolListReceived;
+
+        /// <summary>
+        /// وقتی تاریخچه‌ی بومیِ MN1/W1/D1/H4/H1 (پاسخ به RequestBiasHistory)
+        /// از EA برسه. tag یکی از "MN1","W1","D1","H4","H1" است.
+        /// </summary>
+        public event Action<string, List<Candle>>? BiasHistoryReceived;
+
+        public static string GetDefaultFeedFolder()
+        {
+            string appData = Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData);
+            return Path.Combine(appData, "MetaQuotes", "Terminal", "Common", "Files", "LCA");
+        }
+
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 137
+        /// </summary>
+        public event Action<List<string>>? SymbolListReceived;
+
+        /// <summary>
+        /// وقتی تاریخچه‌ی بومیِ MN1/W1/D1/H4/H1 (پاسخ به RequestBiasHistory)
+        /// از EA برسه. tag یکی از "MN1","W1","D1","H4","H1" است.
+        /// </summary>
+        public event Action<string, List<Candle>>? BiasHistoryReceived;
+
+        public static string GetDefaultFeedFolder()
+        {
+            string appData = Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData);
+            return Path.Combine(appData, "MetaQuotes", "Terminal", "Common", "Files", "LCA");
+        }
+
+        public async Task StartAsync(int port = 8890)
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 166
+            // همون یک نوشتنِ اول، با هم فرستاده می‌شن.
+            try
+            {
+                File.WriteAllText(
+                    Path.Combine(FeedFolder, "lca_ready.txt"),
+                    DateTime.Now.ToString("o") + "\nREQ_HISTORY|" + SymbolOrAuto + "|" + Timeframe + "|" + HistoryBars + "\nREQ_SYMBOLS\n" + BiasRequestLine,
+                    Encoding.UTF8);
+            }
+            catch { }
+
+            _cts = new CancellationTokenSource();
+            IsListening = true;
+            IsClientConnected = false;
+            _historyLoaded = false;
+            RaiseStatus($"File bridge: {FeedFolder}");
+
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 198
+        /// <summary>
+        /// تغییر نماد/تایم‌فریم Bridge بدون حذف و Attach مجدد EA.
+        /// Bridge روی یک چارت ثابت می‌ماند و این فرمان را از طریق
+        /// Common\Files\LCA\lca_ready.txt دریافت می‌کند.
+        /// </summary>
+        public void SetSelection(string symbol, string timeframe)
+        {
+            if (string.IsNullOrWhiteSpace(symbol)) return;
+            if (string.IsNullOrWhiteSpace(timeframe)) timeframe = "H1";
+
+            Symbol = symbol.Trim();
+            Timeframe = timeframe.Trim().ToUpperInvariant();
+
+            // باگ مهم: قبلاً وقتی نماد عوض می‌شد، فقط REQ_HISTORY (کندل‌های
+            // اجرا) دوباره درخواست می‌شد، نه REQ_BIAS — یعنی Monthly/Weekly/
+            // Daily/H4/H1 همچنان مال نمادِ قبلی (همونی که موقع اولین Connect
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 201
+        /// Common\Files\LCA\lca_ready.txt دریافت می‌کند.
+        /// </summary>
+        public void SetSelection(string symbol, string timeframe)
+        {
+            if (string.IsNullOrWhiteSpace(symbol)) return;
+            if (string.IsNullOrWhiteSpace(timeframe)) timeframe = "H1";
+
+            Symbol = symbol.Trim();
+            Timeframe = timeframe.Trim().ToUpperInvariant();
+
+            // باگ مهم: قبلاً وقتی نماد عوض می‌شد، فقط REQ_HISTORY (کندل‌های
+            // اجرا) دوباره درخواست می‌شد، نه REQ_BIAS — یعنی Monthly/Weekly/
+            // Daily/H4/H1 همچنان مال نمادِ قبلی (همونی که موقع اولین Connect
+            // بارگذاری شده بود) می‌موندن، حتی بعد از سوییچ کامل به نماد
+            // جدید. همچنین ContractSize واقعیِ نمادِ قبلی هم دیگه معتبر
+            // نیست تا مقدار تازه برسه. حالا هر دو مورد با سوییچ نماد درست
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 204
+        {
+            if (string.IsNullOrWhiteSpace(symbol)) return;
+            if (string.IsNullOrWhiteSpace(timeframe)) timeframe = "H1";
+
+            Symbol = symbol.Trim();
+            Timeframe = timeframe.Trim().ToUpperInvariant();
+
+            // باگ مهم: قبلاً وقتی نماد عوض می‌شد، فقط REQ_HISTORY (کندل‌های
+            // اجرا) دوباره درخواست می‌شد، نه REQ_BIAS — یعنی Monthly/Weekly/
+            // Daily/H4/H1 همچنان مال نمادِ قبلی (همونی که موقع اولین Connect
+            // بارگذاری شده بود) می‌موندن، حتی بعد از سوییچ کامل به نماد
+            // جدید. همچنین ContractSize واقعیِ نمادِ قبلی هم دیگه معتبر
+            // نیست تا مقدار تازه برسه. حالا هر دو مورد با سوییچ نماد درست
+            // می‌شن.
+            HasSymbolSpec = false;
+
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 208
+            Symbol = symbol.Trim();
+            Timeframe = timeframe.Trim().ToUpperInvariant();
+
+            // باگ مهم: قبلاً وقتی نماد عوض می‌شد، فقط REQ_HISTORY (کندل‌های
+            // اجرا) دوباره درخواست می‌شد، نه REQ_BIAS — یعنی Monthly/Weekly/
+            // Daily/H4/H1 همچنان مال نمادِ قبلی (همونی که موقع اولین Connect
+            // بارگذاری شده بود) می‌موندن، حتی بعد از سوییچ کامل به نماد
+            // جدید. همچنین ContractSize واقعیِ نمادِ قبلی هم دیگه معتبر
+            // نیست تا مقدار تازه برسه. حالا هر دو مورد با سوییچ نماد درست
+            // می‌شن.
+            HasSymbolSpec = false;
+
+            try
+            {
+                Directory.CreateDirectory(FeedFolder);
+                File.WriteAllText(
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 220
+            try
+            {
+                Directory.CreateDirectory(FeedFolder);
+                File.WriteAllText(
+                    Path.Combine(FeedFolder, "lca_ready.txt"),
+                    DateTime.Now.ToString("o") + "\nREQ_HISTORY|" + SymbolOrAuto + "|" + Timeframe + "|" + HistoryBars + "\n" + BiasRequestLine,
+                    Encoding.UTF8);
+                RaiseStatus($"Switch requested: {Symbol} / {Timeframe}");
+            }
+            catch (Exception ex)
+            {
+                RaiseStatus("Symbol/timeframe switch error: " + ex.Message);
+            }
+        }
+
+
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 222
+                Directory.CreateDirectory(FeedFolder);
+                File.WriteAllText(
+                    Path.Combine(FeedFolder, "lca_ready.txt"),
+                    DateTime.Now.ToString("o") + "\nREQ_HISTORY|" + SymbolOrAuto + "|" + Timeframe + "|" + HistoryBars + "\n" + BiasRequestLine,
+                    Encoding.UTF8);
+                RaiseStatus($"Switch requested: {Symbol} / {Timeframe}");
+            }
+            catch (Exception ex)
+            {
+                RaiseStatus("Symbol/timeframe switch error: " + ex.Message);
+            }
+        }
+
+
+        public void RequestHistory()
+        {
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 226
+                    Encoding.UTF8);
+                RaiseStatus($"Switch requested: {Symbol} / {Timeframe}");
+            }
+            catch (Exception ex)
+            {
+                RaiseStatus("Symbol/timeframe switch error: " + ex.Message);
+            }
+        }
+
+
+        public void RequestHistory()
+        {
+            try
+            {
+                Directory.CreateDirectory(FeedFolder);
+                File.WriteAllText(
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 238
+            try
+            {
+                Directory.CreateDirectory(FeedFolder);
+                File.WriteAllText(
+                    Path.Combine(FeedFolder, "lca_ready.txt"),
+                    DateTime.Now.ToString("o") + "\nREQ_HISTORY|" + SymbolOrAuto + "|" + Timeframe + "|" + HistoryBars + "\n",
+                    Encoding.UTF8);
+                RaiseStatus("History requested…");
+            }
+            catch (Exception ex)
+            {
+                RaiseStatus("RequestHistory error: " + ex.Message);
+            }
+        }
+
+        /// <summary>
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 249
+                RaiseStatus("RequestHistory error: " + ex.Message);
+            }
+        }
+
+        /// <summary>
+        /// از EA می‌خواد تاریخچه‌ی بومیِ MN1/W1/D1/H4/H1 (نه ساخته‌شده از M1)
+        /// رو برای نماد فعلی بفرسته — تا بایاس دیگه گروگانِ کشِ محدودِ M1
+        /// نباشه و کاربر مجبور نشه هر روز CSV دستی export/load کنه.
+        /// </summary>
+        public void RequestBiasHistory()
+        {
+            try
+            {
+                Directory.CreateDirectory(FeedFolder);
+                File.WriteAllText(
+                    Path.Combine(FeedFolder, "lca_ready.txt"),
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 262
+                Directory.CreateDirectory(FeedFolder);
+                File.WriteAllText(
+                    Path.Combine(FeedFolder, "lca_ready.txt"),
+                    DateTime.Now.ToString("o") + "\n" + BiasRequestLine,
+                    Encoding.UTF8);
+                RaiseStatus("Native MN1/W1/D1/H4/H1 history requested…");
+            }
+            catch (Exception ex)
+            {
+                RaiseStatus("RequestBiasHistory error: " + ex.Message);
+            }
+        }
+
+
+        /// <summary>
+        /// از EA می‌خواد لیست نمادهای همین‌الان‌فعال در Market Watch رو
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 329
+                    string meta = File.ReadAllText(metaPath, Encoding.UTF8).Trim();
+                    var mp = meta.Split('|');
+                    if (mp.Length >= 2)
+                    {
+                        if (!string.IsNullOrWhiteSpace(mp[0])) Symbol = mp[0].Trim();
+                        if (!string.IsNullOrWhiteSpace(mp[1])) Timeframe = mp[1].Trim();
+                    }
+                    // مقادیرِ واقعیِ ContractSize/MinLot/LotStep/Digits که مستقیم از
+                    // خودِ MetaTrader اومدن — دیگه نیازی به حدس زدن از روی قیمت نیست.
+                    if (mp.Length >= 6 &&
+                        double.TryParse(mp[2], NumberStyles.Any, CultureInfo.InvariantCulture, out var cs) && cs > 0 &&
+                        double.TryParse(mp[3], NumberStyles.Any, CultureInfo.InvariantCulture, out var ml) && ml > 0 &&
+                        double.TryParse(mp[4], NumberStyles.Any, CultureInfo.InvariantCulture, out var ls) && ls > 0 &&
+                        int.TryParse(mp[5], NumberStyles.Any, CultureInfo.InvariantCulture, out var dg))
+                    {
+                        ContractSize = cs;
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 382
+                    }
+                }
+                catch { }
+            }
+
+            // بایاسِ بومی: پاسخ به RequestBiasHistory — MN1/W1/D1/H4/H1،
+            // هر کدوم در فایل جدای خودش، با همون فرمتِ history.csv.
+            foreach (var (tag, fileName) in BiasFileMap)
+            {
+                string p = Path.Combine(FeedFolder, fileName);
+                if (!File.Exists(p)) continue;
+                try
+                {
+                    var info = new FileInfo(p);
+                    var prev = _lastBiasWrite.TryGetValue(tag, out var pw) ? pw : DateTime.MinValue;
+                    if (info.LastWriteTime != prev && info.Length > 20)
+
+FILE: D:\forex\LCA\LCA finall\project\LCA_v242_2026-12-01\LCA_v242_2026-12-01\Services\LiveFeedService.cs | LINE: 524
+                        var bars = LoadHistoryCsv(histPath);
+                        if (bars.Count > 0)
+                        {
+                            _historyLoaded = true;
+                            RaiseStatus($"History loaded: {bars.Count} bars");
+                            HistoryReceived?.Invoke(Symbol, Timeframe, bars);
+                        }
+                    }
+                }
+                catch (Exception ex)
+                {
+                    RaiseStatus("History read error: " + ex.Message);
+                }
+            }
+        }
+
