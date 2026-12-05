@@ -114,38 +114,77 @@ class TsetmcAdapter:
     (TSETMC blocks aggressive clients)."""
     BASE = "https://cdn.tsetmc.com/api"
     HEADERS = {"User-Agent": "Mozilla/5.0 (LCA IranBridge)", "Accept": "application/json"}
-    def __init__(self, specs, cache_path="tsetmc_codes.json", delay=0.4):
+    def __init__(self, specs, cache_path="tsetmc_codes.json", delay=2.0):
         # specs: list of (display_name, InsCode or None)
         self.specs, self.delay, self.cache_path = specs, delay, cache_path
         self.timestamps, self.volumes, self.errors = {}, {}, []
         self.daily_bars = {}
         self._last_vol, self._fail, self._skip_until = {}, {}, {}
-        try: self.codes = json.load(open(cache_path, encoding="utf-8"))
-        except Exception: self.codes = {}
+        try:
+            with open(cache_path, encoding="utf-8") as fh:
+                self.codes = json.load(fh)
+        except Exception:
+            self.codes = {}
+
     @staticmethod
-    def http_json(url, timeout=15):
+    def normalize_symbol(value):
+        # TSETMC often returns Arabic Yeh/Kaf while the database uses Persian forms.
+        return "".join({"ي": "ی", "ك": "ک"}.get(ch, ch)
+                       for ch in str(value or "").strip())
+
+    @staticmethod
+    def http_json(url, timeout=20):
         req = urllib.request.Request(url, headers=TsetmcAdapter.HEADERS)
         with urllib.request.urlopen(req, timeout=timeout) as f:
             return json.load(f)
+
+    def save_codes(self):
+        # Persist every resolved code immediately; a crash never loses earlier progress.
+        tmp = self.cache_path + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as fh:
+            json.dump(self.codes, fh, ensure_ascii=False, indent=1)
+        os.replace(tmp, self.cache_path)
+
     def resolve(self, name, code=None):
-        if code: return str(code)
-        if name in self.codes: return self.codes[name]
-        data = self.http_json(f"{self.BASE}/Instrument/GetInstrumentSearch/{urllib.parse.quote(name)}")
+        if code:
+            return str(code)
+        if name in self.codes:
+            return self.codes[name]
+
+        url = f"{self.BASE}/Instrument/GetInstrumentSearch/{urllib.parse.quote(name)}"
+        last_error = None
+        for attempt in range(3):
+            try:
+                data = self.http_json(url, timeout=20)
+                break
+            except (TimeoutError, urllib.error.URLError) as exc:
+                last_error = exc
+                if attempt == 2:
+                    raise
+                wait = (2, 5)[attempt]
+                print(f"TSETMC search retry {attempt + 1}/2 for {name}: {type(exc).__name__}; wait {wait}s",
+                      flush=True)
+                time.sleep(wait)
+        else:
+            raise last_error
+
         self.last_search_response = data
         rows = data.get("instrumentSearch", []) if isinstance(data, dict) else []
-        exact = [r for r in rows if str(r.get("lVal18AFC", "")).strip() == name]
-        # Never silently select the first fuzzy result: that could map the
-        # requested ticker to a different listed instrument.
+        wanted = self.normalize_symbol(name)
+        exact = [r for r in rows
+                 if self.normalize_symbol(r.get("lVal18AFC", "")) == wanted]
+        # Exact match after Arabic/Persian character normalization only;
+        # never choose a fuzzy or first search result.
         if len(exact) != 1:
             raise ValueError(
-                f"expected exactly one exact instrument-name match for {name!r}; "
+                f"expected exactly one normalized exact match for {name!r}; "
                 f"found {len(exact)}"
             )
         pick = exact[0]
         if not pick.get("insCode"):
             raise ValueError(f"exact match has no insCode: {name}")
         self.codes[name] = str(pick["insCode"])
-        json.dump(self.codes, open(self.cache_path, "w", encoding="utf-8"), ensure_ascii=False)
+        self.save_codes()
         return self.codes[name]
     @staticmethod
     def parse_time(d_even, h_even):
@@ -156,7 +195,11 @@ class TsetmcAdapter:
         out, self.errors = {}, []
         self.timestamps, self.volumes, self.daily_bars = {}, {}, {}
         now = time.time()
-        for name, code in self.specs:
+        total = len(self.specs)
+        for index, (name, code) in enumerate(self.specs, 1):
+            if index == 1 or index % 10 == 0 or index == total:
+                print(f"TSETMC progress: {index}/{total} symbols | cached InsCodes: {len(self.codes)}",
+                      flush=True)
             if now < self._skip_until.get(name, 0): continue
             try:
                 ins = self.resolve(name, code)
@@ -228,7 +271,8 @@ def _probe_resolve(name):
     t = TsetmcAdapter([], cache_path="__tsetmc_probe_no_cache__.json")
     search_data = t.http_json(f"{t.BASE}/Instrument/GetInstrumentSearch/{urllib.parse.quote(name)}")
     rows = search_data.get("instrumentSearch", []) if isinstance(search_data, dict) else []
-    exact = [r for r in rows if str(r.get("lVal18AFC", "")).strip() == name]
+    wanted = TsetmcAdapter.normalize_symbol(name)
+    exact = [r for r in rows if TsetmcAdapter.normalize_symbol(r.get("lVal18AFC", "")) == wanted]
     if len(exact) != 1 or not exact[0].get("insCode"):
         raise SystemExit(f"Expected exactly one exact match for {name!r}; found {len(exact)} "
                          f"(search returned {len(rows)} rows). Nothing else was requested.")
@@ -930,7 +974,8 @@ if __name__ == "__main__":
         print("SEARCH RESPONSE:")
         print(json.dumps(search_data, ensure_ascii=False, indent=2))
         rows = search_data.get("instrumentSearch", []) if isinstance(search_data, dict) else []
-        exact = [r for r in rows if str(r.get("lVal18AFC", "")).strip() == a.probe]
+        wanted = TsetmcAdapter.normalize_symbol(a.probe)
+        exact = [r for r in rows if TsetmcAdapter.normalize_symbol(r.get("lVal18AFC", "")) == wanted]
         if len(exact) != 1 or not exact[0].get("insCode"):
             sys.exit(f"Expected exactly one exact match for {a.probe!r}; found {len(exact)}. No price lookup performed.")
         code = str(exact[0]["insCode"])
