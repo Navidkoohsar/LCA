@@ -29,7 +29,7 @@ from datetime import datetime, timedelta, timezone
 
 TF_SEC = {"M1": 60, "M5": 300, "M15": 900, "M30": 1800, "H1": 3600, "H4": 14400, "D1": 86400}
 TEHRAN = timezone(timedelta(hours=3, minutes=30))
-BRIDGE_VERSION = "0.3.3"   # 0.3.3: verify-adjust numeric pClosing check, exact size-class bounds, strict dates (stage 2c rules otherwise); live service, adapters and LCA file protocol unchanged since 0.2
+BRIDGE_VERSION = "0.3.4"   # 0.3.4: pass TSETMC daily OHLCV through CompositeAdapter to the live D1 bar; prior history, tick storage and other timeframes unchanged
 
 # ---------------------------------------------------------------- adapters
 class FakeAdapter:
@@ -154,7 +154,7 @@ class TsetmcAdapter:
         return int(dt.timestamp())
     def fetch(self):
         out, self.errors = {}, []
-        self.timestamps, self.volumes = {}, {}
+        self.timestamps, self.volumes, self.daily_bars = {}, {}, {}
         now = time.time()
         for name, code in self.specs:
             if now < self._skip_until.get(name, 0): continue
@@ -167,6 +167,28 @@ class TsetmcAdapter:
                 if not info.get("dEven") or info.get("hEven") is None: raise ValueError("no timestamp")
                 out[name] = float(price)
                 self.timestamps[name] = self.parse_time(info["dEven"], info["hEven"])
+
+                # Keep the exchange's current daily OHLCV separate from tick observations.
+                # Close follows the agreed LCA convention: pDrCotVal (last traded price).
+                try:
+                    o = float(info["priceFirst"])
+                    h = float(info["priceMax"])
+                    lo = float(info["priceMin"])
+                    cl = float(info["pDrCotVal"])
+                    if min(o, h, lo, cl) <= 0 or lo > h or not (lo <= o <= h and lo <= cl <= h):
+                        raise ValueError("invalid daily OHLC")
+                    self.daily_bars[name] = {
+                        "date": int(info["dEven"]),
+                        "open": o,
+                        "high": h,
+                        "low": lo,
+                        "close": cl,
+                        "volume": float(info.get("qTotTran5J") or 0),
+                    }
+                except (KeyError, TypeError, ValueError, OverflowError):
+                    # A missing/invalid OHLC payload must not discard a valid live quote.
+                    pass
+
                 cum = info.get("qTotTran5J")
                 if cum is not None:
                     cum = float(cum); last = self._last_vol.get(name)
@@ -185,13 +207,16 @@ class CompositeAdapter:
     """Runs several adapters; a failing adapter never blocks the others."""
     def __init__(self, adapters):
         self.adapters = adapters; self.timestamps, self.volumes, self.errors = {}, {}, []
+        self.daily_bars = {}
     def fetch(self):
         out, self.timestamps, self.volumes, self.errors = {}, {}, {}, []
+        self.daily_bars = {}
         for a in self.adapters:
             try: out.update(a.fetch())
             except Exception as e: self.errors.append(f"{type(a).__name__}: {str(e)[:60]}")
             self.timestamps.update(getattr(a, "timestamps", {}))
             self.volumes.update(getattr(a, "volumes", {}))
+            self.daily_bars.update(getattr(a, "daily_bars", {}))
             self.errors += list(getattr(a, "errors", []))
         return out
 
@@ -813,6 +838,18 @@ class Bridge:
         if not r: return
         ts, price = r
         self.w("tick.txt", f"TICK|{self.sym}|{self.fmt(price)}|{self.fmt(price)}|{to_server_time(ts) * 1000}")
+        # For TSETMC D1, publish the exchange's actual current-day OHLCV.
+        # Other sources and timeframes keep the original tick aggregation.
+        daily = getattr(self.ad, "daily_bars", {}).get(self.sym)
+        if self.tf == "D1" and daily:
+            k = TsetmcAdapter.parse_time(daily["date"], 90000)
+            o, h, l, cl, v = (
+                daily["open"], daily["high"], daily["low"],
+                daily["close"], daily["volume"],
+            )
+            self.w("bar.txt", f"BAR|{self.sym}|{self.tf}|{to_server_time(k)}|{self.fmt(o)}|{self.fmt(h)}|{self.fmt(l)}|{self.fmt(cl)}|{v}")
+            return
+
         c = self.st.candles(self.sym, self.tf, 1)
         if c:
             k, o, h, l, cl, v = c[-1]
