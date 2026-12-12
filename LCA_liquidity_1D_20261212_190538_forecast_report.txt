@@ -1,0 +1,116 @@
+﻿LCA FORECAST EVALUATION  (current model only; no interpolated or synthetic price path)
+Timeframe: 1D   Generated: 2026-12-12 19:05:41
+Points: 4820   complete at chosen horizon: 4768   incomplete (excluded): 52
+
+DEFINITIONS
+  Created = last closed candle t at BreakTime; Ref = Close[t]; ATR = ATR14[t]; window = candles t+1 .. t+h.
+  ActUp(h) = max(0, max High - Ref)/ATR ; ActDn(h) = max(0, Ref - min Low)/ATR ; FavMove (=MFE) = excursion in the point's direction, AdvMove (=MAE of a trade) = the opposite excursion over the same window.
+  Q50/Q80 = quantiles of the model's own excursion histogram at creation time (walk-forward, older bars only); resolution 0.05 ATR; no interpolation.
+  err = Act - Q50 (ATR). ErrAbs=mean|err| (forecast error, NOT the adverse move), RMSE, Bias=mean err, Max=max|err|. Cov50/Cov80 = % of samples with Act <= Q50 / Q80 (ideal 50 / 80).
+  StopCover = % with AdvMove <= suggested stop (ideal ~80). P = PredictedProbPct, Hit = % touched within the chosen horizon.
+  Unconditional quantiles are the same for all points created on the same candle, so the per-horizon table uses one row per candle.
+  Direction column in the CSV = break direction of the liquidity; PointSide = where the level lies relative to Ref (Up = above, Down = below). All FavMove/AdvMove/Cov tables use PointSide.
+
+DATA CHECK (same sample list as the CSV)
+  CSV rows = 4820; complete at chosen horizon = 4768; Act values checked = 57332; negative Act values = 0 (must be 0); negative FavMove/AdvMove at chosen horizon = 0 (must be 0).
+
+1) PER HORIZON  (all directions; Q50/Q80 vs actual max excursion)
+Horizon Side      n ErrAbs   RMSE   Bias    Max  Cov50  Cov80
+     3  High   1178  0.80   1.11   0.38   5.53   44.5   67.4
+     3  Low    1178  0.78   1.17   0.39  11.47   47.5   71.0
+     3  DirAcc  1177  55.3%
+     6  High   1178  1.13   1.63   0.51   7.82   46.1   71.6
+     6  Low    1178  1.03   1.53   0.51  13.58   46.9   72.8
+     6  DirAcc  1178  54.6%
+    12  High   1177  1.62   2.28   0.67  11.21   46.8   72.8
+    12  Low    1177  1.31   1.89   0.58  15.25   46.6   74.8
+    12  DirAcc  1177  55.6%
+    24  High   1173  2.42   3.39   1.05  13.28   48.2   74.3
+    24  Low    1173  1.75   2.53   0.74  14.91   48.8   74.4
+    24  DirAcc  1173  58.7%
+    48  High   1165  3.67   5.19   1.31  25.61   50.2   76.9
+    48  Low    1165  2.23   3.14   0.94  19.94   48.1   73.6
+    48  DirAcc  1165  62.4%
+    96  High   1156  5.59   7.71   1.86  33.49   49.4   78.5
+    96  Low    1156  2.95   4.41   1.49  25.16   44.0   70.4
+    96  DirAcc  1156  67.1%
+
+2) BY POINT TYPE  (at the point's chosen horizon; Act/Q = excursion in the point's direction)
+Group              n  compl    P%   Hit% ErrAbs   RMSE   Bias  Cov50  Cov80 StopCov  AdvMove(avg)
+SL                1566   1564  42.4   38.1  1.16   1.81   0.09   69.8   83.7     51.5        2.75
+TP1               1566   1537  67.0   68.6  3.18   5.06   2.43   34.2   66.2     83.9        3.63
+BE                 844    842  94.7  100.0  2.36   3.60   2.35    4.9   36.7     98.0        0.58
+TP2                844    825  67.3   74.1  5.34   8.01   4.88   18.2   56.2     90.8        2.84
+
+3) BY POINT SIDE (Up = level above price, Down = below)
+Group              n  compl    P%   Hit% ErrAbs   RMSE   Bias  Cov50  Cov80 StopCov  AdvMove(avg)
+Up                2549   2537  68.4   69.3  2.96   5.20   2.18   39.2   67.5     78.0        1.71
+Down              2271   2231  58.7   60.3  2.50   4.22   1.95   36.5   62.1     75.8        3.76
+
+4) BY PREDICTED PROBABILITY
+Group              n  compl    P%   Hit% ErrAbs   RMSE   Bias  Cov50  Cov80 StopCov  AdvMove(avg)
+<50%              1482   1477  34.5   42.4  2.02   3.73   1.13   57.6   74.6     62.1        2.84
+50-60%             549    532  55.1   57.5  2.69   4.69   1.85   46.8   68.6     72.2        3.25
+60-70%             642    627  65.2   62.7  2.69   4.35   1.95   36.4   70.3     77.0        3.47
+70-80%             682    678  75.1   68.4  2.66   4.45   1.96   36.4   73.0     83.9        3.39
+80-90%             647    638  84.4   79.3  4.51   7.15   3.83   27.7   62.1     83.4        2.70
+90-100%            818    816  96.3   99.0  2.82   4.70   2.73    6.9   36.8     96.1        0.73
+
+5) BY DISTANCE (ATR)
+Group              n  compl    P%   Hit% ErrAbs   RMSE   Bias  Cov50  Cov80 StopCov  AdvMove(avg)
+0-0.5              553    552  67.0   66.7  0.81   1.26   0.29   55.6   74.1     56.7        1.32
+0.5-1              844    844  56.5   52.5  0.94   1.33   0.37   50.1   73.1     69.2        1.39
+1-2               1238   1230  61.6   61.0  1.95   2.79   1.11   43.3   65.8     75.9        2.52
+2-4               1381   1360  70.2   72.6  3.39   5.18   2.63   31.8   64.6     84.3        3.69
+>=4                804    782  62.2   71.0  6.20   8.75   5.70   14.5   49.2     88.5        3.42
+
+6) BY CHOSEN HORIZON (bars)
+Group              n  compl    P%   Hit% ErrAbs   RMSE   Bias  Cov50  Cov80 StopCov  AdvMove(avg)
+3 bars             934    933  61.8   59.1  0.77   1.16   0.24   55.2   75.1     58.8        1.28
+6 bars             526    526  57.9   55.9  1.16   1.61   0.56   45.6   68.6     74.0        1.42
+12 bars            678    678  59.7   58.7  1.63   2.30   0.81   46.2   69.3     77.0        1.94
+24 bars            718    711  65.4   68.2  2.53   3.60   1.70   38.1   64.8     78.1        2.49
+48 bars            754    747  71.6   71.8  3.55   5.35   2.55   35.7   67.7     83.7        3.04
+96 bars           1210   1173  64.8   71.5  5.29   7.80   4.85   17.2   51.2     87.7        4.62
+
+7) WHERE THE MODEL IS STRONGER / WEAKER  (groups above with >= 30 complete samples; ranked by |P - Hit|, i.e. calibration gap in points)
+  Best calibrated:
+    6) 48 bars             gap 0.2 pts  (n=747)
+    5) 0-0.5               gap 0.3 pts  (n=552)
+    5) 1-2                 gap 0.7 pts  (n=1230)
+    3) Up                  gap 0.9 pts  (n=2537)
+  Weakest calibrated:
+    5) >=4                 gap 8.8 pts  (n=782)
+    4) <50%                gap 7.9 pts  (n=1477)
+    6) 96 bars             gap 6.7 pts  (n=1173)
+    2) TP2                 gap 6.7 pts  (n=825)
+
+8) STOP-LOSS CALIBRATION (walk-forward): before = model stop (unconditional q80 of the adverse move), after = before x StopMult
+   StopMult = 80th percentile of past (AdvMove / before-stop) over SL points whose horizon had ALREADY completed when the point was created
+   (last 600 per horizon bucket 3-6 / 12-24 / 48-96 bars, min 80 samples, else all buckets, else x1 = warm-up). Only SL points are adjusted; other types are shown unchanged.
+   SimR = idealised check: entry Close[t], target = the level, risk = stop, stop first if both touched in one candle, time-out exit at the chosen horizon close. NOT the S9 rules.
+   Before/after comparisons use only samples with a learned multiplier (warm-up excluded) so both columns cover identical samples.
+   SL warm-up samples excluded: 85 of 1564
+
+Group                n  Cov(bef) Cov(aft) | stop med/mean ATR bef    aft | mult mean | win% bef  aft | avgR bef    aft | sumR bef     aft | medRR bef  aft
+SL                   1479     50.9     78.4 |      2.10/ 2.79   3.25/ 4.06 |     1.52 |    36.8  42.0 |  -0.412 -0.266 |   -609.8  -393.9 |      0.35 0.24
+TP1                  1537     83.9     83.9 |      5.25/ 7.50   5.25/ 7.50 |     1.00 |    72.7  72.7 |   0.180  0.180 |    276.3   276.3 |      0.50 0.50
+BE                    842     98.0     98.0 |      1.95/ 2.97   1.95/ 2.97 |     1.00 |   100.0 100.0 |   0.386  0.386 |    325.3   325.3 |      0.39 0.39
+TP2                   825     90.8     90.8 |      6.45/ 8.42   6.45/ 8.42 |     1.00 |    83.0  83.0 |   0.464  0.464 |    382.5   382.5 |      0.67 0.67
+
+SL only, by horizon bucket / side / time order (thirds):
+SL near 3-6           894     44.9     80.2 |      1.45/ 1.62   2.40/ 2.67 |     1.65 |    31.5  38.1 |  -0.490 -0.289 |   -438.3  -258.5 |      0.36 0.22
+SL mid 12-24          498     59.4     74.5 |      3.35/ 3.73   4.43/ 4.81 |     1.29 |    43.4  46.6 |  -0.307 -0.239 |   -152.7  -119.2 |      0.35 0.27
+SL far 48-96           87     64.4     81.6 |      8.40/ 9.47  12.27/14.05 |     1.49 |    54.0  55.2 |  -0.216 -0.186 |    -18.8   -16.1 |      0.25 0.17
+SL side Up            617     47.0     77.8 |      1.45/ 1.97   2.48/ 2.96 |     1.55 |    32.3  38.9 |  -0.452 -0.264 |   -278.6  -162.7 |      0.46 0.30
+SL side Down          862     53.7     78.8 |      2.25/ 3.38   3.74/ 4.85 |     1.49 |    40.1  44.2 |  -0.384 -0.268 |   -331.2  -231.2 |      0.32 0.22
+SL time 1/3           493     52.9     78.7 |      2.20/ 3.01   3.09/ 4.25 |     1.47 |    40.0  46.2 |  -0.373 -0.229 |   -184.0  -112.9 |      0.32 0.22
+SL time 2/3           493     50.5     78.3 |      2.10/ 2.75   3.44/ 4.07 |     1.54 |    34.7  38.7 |  -0.423 -0.284 |   -208.4  -140.1 |      0.38 0.25
+SL time 3/3           493     49.3     78.1 |      1.95/ 2.61   3.16/ 3.86 |     1.54 |    35.9  41.0 |  -0.441 -0.286 |   -217.5  -140.9 |      0.35 0.23
+
+SL stop distribution (ATR), n=1479:   p10    p25    p50    p75    p90
+  before                         1.35   1.40   2.10   3.25   5.05
+  after                          2.26   2.32   3.25   4.26   6.79
+  StopMult                       1.21   1.39   1.59   1.66   1.71
+
+Note: this is an honest replay over the loaded candles only (older bars only at each point). Samples are not independent (neighbouring points overlap in time), so small differences between groups are not significant.
